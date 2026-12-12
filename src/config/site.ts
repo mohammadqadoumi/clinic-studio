@@ -13,7 +13,7 @@ export const site = {
 
   // WhatsApp number in international format, digits only, no "+" or spaces.
   // Example: Jordan 0791234567 -> "962791234567"
-  whatsapp: "000000000000",
+  whatsapp: "962786198405",
 
   // Email shown on the Contact page.
   email: "hello@example.com",
