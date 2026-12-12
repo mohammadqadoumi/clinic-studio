@@ -16,7 +16,7 @@ export const site = {
   whatsapp: "962786198405",
 
   // Email shown on the Contact page.
-  email: "hello@example.com",
+  email: "mohammadqadoumi@gmail.com",
 
   // Starting prices for each package (shown as "From ...").
   // Change the currency and numbers to suit your local market.
