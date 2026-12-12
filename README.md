@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Clinic Studio — business website (English + Arabic)
 
-## Getting Started
+A bilingual website for a freelance studio that builds websites for doctors and clinics.
+Built with **Next.js** and **Tailwind CSS**.
 
-First, run the development server:
+## Run it on your computer
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+1. Install [Node.js](https://nodejs.org) (version 20 or newer).
+2. Open a terminal in this folder and run:
+
+   ```bash
+   npm install
+   ```
+
+   ```bash
+   npm run dev
+   ```
+
+3. Open <http://localhost:3000> in your browser. Edit a file, save, and the page updates.
+
+## Where to change things
+
+| You want to change…                        | Edit this file                         |
+| ------------------------------------------ | -------------------------------------- |
+| Business name, WhatsApp number, email, prices | `src/config/site.ts`                |
+| Any English text                           | `src/dictionaries/en.json`             |
+| Any Arabic text                            | `src/dictionaries/ar.json`             |
+| Brand colours                              | `src/app/globals.css` (the `@theme` block) |
+| Header / footer                            | `src/components/Header.tsx`, `Footer.tsx` |
+
+Rule: when you add text to `en.json`, add the same key to `ar.json`.
+
+## How the project is organized
+
+```
+src/
+  app/[lang]/          ← one folder per page; [lang] is "en" or "ar"
+    layout.tsx         ← wraps every page (header, footer, fonts, right-to-left for Arabic)
+    page.tsx           ← Home        (/en, /ar)
+    services/page.tsx  ← Packages    (/en/services)
+    demo/page.tsx      ← Demo clinic (/en/demo)
+    about/page.tsx     ← About
+    contact/page.tsx   ← Contact
+  components/          ← reusable pieces (header, footer, contact form, icons)
+  config/site.ts       ← your business settings
+  dictionaries/        ← all the words, in English and Arabic
+  proxy.ts             ← sends visitors to /en or /ar based on their browser language
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Before going live
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [ ] Choose the final business name and update `src/config/site.ts`
+- [ ] Put in your real WhatsApp number and email
+- [ ] Set prices and currency for your market
+- [ ] Rewrite the About page in your own words
+- [ ] Buy a domain and deploy to [Vercel](https://vercel.com) (connect the GitHub repository; it builds automatically)

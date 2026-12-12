@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "description": "Modern, mobile-friendly websites and online booking for doctors and clinics."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "demo": "Demo",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Talk on WhatsApp",
+    "menu": "Menu",
+    "switchLanguage": "العربية"
+  },
+  "home": {
+    "eyebrow": "Websites for doctors and clinics",
+    "heroTitle": "Help new patients find your clinic and book with ease",
+    "heroText": "We build fast, professional websites for doctors, with online booking, WhatsApp contact and Google Maps, so patients can reach you from their phone in seconds.",
+    "ctaPrimary": "See packages",
+    "ctaSecondary": "View a demo clinic site",
+    "whyTitle": "Built for how clinics really work",
+    "why": [
+      {
+        "title": "Made for phones",
+        "text": "Most patients search on their phone. Every site we build is fast and easy to use on small screens."
+      },
+      {
+        "title": "Found on Google",
+        "text": "We set up your Google Business Profile and build pages that search engines understand."
+      },
+      {
+        "title": "Arabic and English",
+        "text": "Reach every patient in their language, with proper right-to-left layout for Arabic."
+      },
+      {
+        "title": "Looked after monthly",
+        "text": "Hosting, updates and small edits are included in your monthly plan. You focus on patients."
+      }
+    ],
+    "stepsTitle": "How it works",
+    "steps": [
+      {
+        "title": "Free consultation",
+        "text": "We talk about your clinic, your patients and what you need."
+      },
+      {
+        "title": "Design and content",
+        "text": "We prepare the pages, photos and text and share a preview with you."
+      },
+      {
+        "title": "Launch",
+        "text": "Your site goes live on your own domain, connected to WhatsApp and Google Maps."
+      },
+      {
+        "title": "Ongoing care",
+        "text": "We keep it updated, secure and online every month."
+      }
+    ],
+    "finalTitle": "Ready to give your clinic a professional online presence?",
+    "finalText": "Send us a message and we will reply within one working day."
+  },
+  "services": {
+    "title": "Packages",
+    "intro": "Clear packages with a one-time setup fee and a small monthly plan for hosting, updates and support.",
+    "from": "From",
+    "popular": "Most popular",
+    "customQuote": "Custom quote",
+    "choose": "Ask about this package",
+    "packages": {
+      "starter": {
+        "name": "Starter website",
+        "desc": "A professional online presence for a solo doctor.",
+        "features": [
+          "Up to 5 pages",
+          "Mobile-friendly design",
+          "WhatsApp and call buttons",
+          "Google Maps location",
+          "Google Business Profile setup"
+        ]
+      },
+      "booking": {
+        "name": "Website and booking",
+        "desc": "Let patients request appointments online.",
+        "features": [
+          "Everything in Starter",
+          "Online appointment requests",
+          "Appointment reminders",
+          "Arabic and English versions"
+        ]
+      },
+      "telemedicine": {
+        "name": "Telemedicine website",
+        "desc": "For doctors who offer online consultations.",
+        "features": [
+          "Everything in Website and booking",
+          "Online payment",
+          "Video consultation link through a trusted provider",
+          "Consultation request form"
+        ]
+      },
+      "clinic": {
+        "name": "Clinic systems",
+        "desc": "Setup, customization and staff training for clinic management software.",
+        "features": [
+          "Needs assessment for your clinic",
+          "Setup of a proven clinic system",
+          "Staff training",
+          "Ongoing support plan"
+        ]
+      }
+    },
+    "monthlyNote": "Every package includes a monthly care plan: hosting, security updates and small edits."
+  },
+  "demo": {
+    "title": "Demo clinic website",
+    "intro": "This is an example of what your clinic's website could look like. Every detail can be changed to match your clinic.",
+    "notice": "Fictional clinic for demonstration only",
+    "clinic": {
+      "name": "Bright Smile Dental Clinic",
+      "doctor": "Dr. Sara Ahmad, Dentist",
+      "tagline": "Gentle, modern dental care for the whole family.",
+      "book": "Book an appointment",
+      "call": "Call the clinic",
+      "servicesTitle": "Our services",
+      "services": [
+        "Check-ups and cleaning",
+        "Fillings",
+        "Teeth whitening",
+        "Children's dentistry",
+        "Orthodontics",
+        "Root canal treatment"
+      ],
+      "hoursTitle": "Opening hours",
+      "hours": [
+        "Saturday to Wednesday: 10:00 to 18:00",
+        "Thursday: 10:00 to 14:00",
+        "Friday: closed"
+      ],
+      "locationTitle": "Location",
+      "location": "Medical Center, 2nd floor, Main Street",
+      "aboutTitle": "About the doctor",
+      "aboutText": "Dr. Sara has more than 10 years of experience and believes every visit should be calm and comfortable."
+    }
+  },
+  "about": {
+    "title": "About us",
+    "paragraphs": [
+      "We are a small studio focused on one thing: helping doctors and clinics succeed online.",
+      "Many doctors lose patients simply because they are hard to find or hard to contact. We fix that with simple, fast websites and booking tools that fit how clinics really work.",
+      "Because we only work with healthcare providers, we understand your world: busy schedules, patient privacy and the need for a professional image."
+    ],
+    "valuesTitle": "What we care about",
+    "values": [
+      {
+        "title": "Privacy first",
+        "text": "Our websites do not store medical records. We collect only what is needed to book an appointment."
+      },
+      {
+        "title": "Clear prices",
+        "text": "Fixed packages and a clear monthly plan, with no surprise bills."
+      },
+      {
+        "title": "Real support",
+        "text": "You can message us directly. We answer and fix things quickly."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact us",
+    "intro": "Tell us about your clinic and we will get back to you within one working day.",
+    "whatsappTitle": "WhatsApp",
+    "whatsappText": "The fastest way to reach us.",
+    "emailTitle": "Email",
+    "formTitle": "Send a message",
+    "name": "Your name",
+    "clinic": "Clinic name and specialty",
+    "message": "How can we help?",
+    "send": "Send on WhatsApp",
+    "note": "This opens WhatsApp with your message ready to send. Nothing is stored on this website.",
+    "messageIntro": "Hello, I'm interested in a website for my clinic."
+  },
+  "footer": {
+    "tagline": "Websites and booking tools for doctors and clinics.",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist.",
+    "back": "Back to home"
+  }
+}
