@@ -15,7 +15,8 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
   const t = dict.services;
 
   const money = (amount: number) =>
-    new Intl.NumberFormat("en", {
+    // English: "JOD 150" · Arabic: "150 د.أ."
+    new Intl.NumberFormat(lang, {
       style: "currency",
       currency: site.currency,
       currencyDisplay: "narrowSymbol",
@@ -57,7 +58,7 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
                   ) : (
                     <>
                       <span className="text-sm text-muted">{t.from} </span>
-                      <span className="inline-block text-3xl font-bold" dir="ltr">{money(price)}</span>
+                      <span className="inline-block text-3xl font-bold">{money(price)}</span>
                     </>
                   )}
                 </p>

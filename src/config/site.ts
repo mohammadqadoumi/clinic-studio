@@ -20,11 +20,11 @@ export const site = {
 
   // Starting prices for each package (shown as "From ...").
   // Change the currency and numbers to suit your local market.
-  currency: "USD",
+  currency: "JOD",
   prices: {
-    starter: 300,
-    booking: 600,
-    telemedicine: 1000,
+    starter: 150,
+    booking: 300,
+    telemedicine: 500,
   },
 };
 
